@@ -7,7 +7,7 @@ library(ggplot2)
 #datasets & functions
 source("Scouting Reports Functions.R")
 teams <- read_excel("College Teams Info.xlsx")
-p4_pbp <- read.csv("p4_pbp.csv")
+p4_pbp <- readRDS("p4_pbp.rds")
 p4_pbp <- clean_play_type(p4_pbp)
 
 ui <- navbarPage(
